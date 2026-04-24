@@ -8,7 +8,7 @@
     .knob .top {
         z-index: 10;
         cursor: default !important;
-        background-image: url('./jahr.svg');
+        background-image: url('./jahr.png');
         background-position: 50% 50%;
         background-size: cover;
     }
