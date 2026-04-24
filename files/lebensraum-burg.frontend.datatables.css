@@ -1,0 +1,94 @@
+
+
+	.dataTables_wrapper { width:100%; float:none !important; padding-bottom:20px;}
+	.dataTables_wrapper  * { float:none !important; }
+
+	.dataTable { width:100%; border-spacing: 2px; border-collapse: separate;}
+	.dataTable .odd { background:rgba(255,255,255,0.3); }
+	.dataTable TD { padding-top:5px; padding-bottom:5px; font-size:11px; padding-left:3px; vertical-align: top; }
+	.dataTable TD:first-child { padding-left:10px; }
+	.dataTable TH { text-transform: uppercase; font-size:13px; font-weight:600; padding-left:3px; text-align:left;}
+	.dataTable TH:first-child { padding-left:10px; }
+
+	
+    .dataTable_label  { width: 100%; }
+	
+	.dataTables_filter { width:400px; border:1px solid #50362d; background-color:#fff; background-color:rgba(255,255,255,0.6) !important; background: #fff url("/website/static/img/icons/search.png") 8px center no-repeat; padding-left:36px;  }
+	.dataTables_filter INPUT { width:100%; border:0; height:28px; background:transparent;}
+	.dataTables_info { float:right !important; margin-right:30px;}
+	.dataTables_paginate { margin-left:20px;}
+
+	.dataTables_wrapper .sorting {
+		cursor:pointer;
+    		background: url("/website/static/img/icons/sortBoth.png") no-repeat scroll right center transparent;
+	}
+	
+	.dataTables_wrapper .sorting_asc {
+		cursor:pointer;
+    		background: url("/website/static/img/icons/sortAsc.png") no-repeat scroll right center transparent;
+	}
+	
+	.dataTables_wrapper .sorting_desc {
+		cursor:pointer;
+    		background: url("/website/static/img/icons/sortDesc.png") no-repeat scroll right center transparent;
+	}
+	
+	.dataTables_scrollHeadInner .dataTable { margin-bottom:0; }
+	
+	
+	 .dataTableCol1 { width:20px;}
+	 .dataTableCol2 { width:220px;}
+	 .dataTableCol3 { width:120px;}
+	 .dataTableCol4 { width:70px;}
+	 .dataTableCol5 { width:60px;}
+	 .dataTableCol6 { width:80px;}
+	 .dataTableCol7 { width:80px;}
+	
+	/*
+	.dataTables_scrollHeadInner .dataTable { width:935px !important; }
+	*/
+	
+	/*
+	#productVariantTable_previous { 
+		margin-right:30px;
+		padding-left:25px; 
+		background: url("../images/icons/spriteGrayArrowLeft.png") no-repeat scroll 0 2px transparent;
+	}
+	
+	#productVariantTable_previous:hover {
+		background-position: 0 -14px;
+	}
+	
+	#productVariantTable_next { 
+		margin-right:30px;
+		padding-right:25px; 
+		background: url("../images/icons/spriteGrayArrowRight.png") no-repeat scroll right 2px transparent;
+	}
+	
+	#productVariantTable_next:hover {
+		background-position: right -14px;
+	}
+	
+	.paginate_disabled_previous {
+		color:#b2b2b2 !important;
+		background-position: 0 2px !important;  
+	}
+	
+	.paginate_disabled_next {
+		color:#b2b2b2 !important;
+		background-position: right 2px !important;  
+	}*/
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
